@@ -103,29 +103,6 @@
             font-weight: 700;
         }
 
-        .c-accordion__item__icon {
-            transform: translateY(-50%);
-            font-family: inherit;
-
-            &::after {
-                content: "+";
-                font-family: inherit;
-                font-weight: 400;
-                font-feature-settings: normal;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-        }
-
-        &[open] .c-accordion__item__icon {
-            transform: translateY(-50%);
-
-            &::after {
-                content: "\2212";
-            }
-        }
-
         .c-accordion__item__content :is(h1, h2, h3, h4, h5, h6) {
             text-decoration: none;
         }
